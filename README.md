@@ -2,13 +2,13 @@
 
 Your rival launches Friday. Your team has finished 60% of its safety tests. Do you ship, wait, invite a few testers or cut the price of your old model?
 
-**[Download AILabTycoon.gbc](https://github.com/shaunralston/AI-Lab-Tycoon/raw/refs/heads/main/AILabTycoon.gbc)** · [Report a bug or share feedback](https://github.com/shaunralston/AI-Lab-Tycoon/issues/new) · [Credits](CREDITS.md)
+**[Download AILabTycoon.gbc](https://github.com/shaunralston/AI-Lab-Tycoon/raw/main/AILabTycoon.gbc)** · [Report a bug or share feedback](https://github.com/shaunralston/AI-Lab-Tycoon/issues/new) · [Credits](CREDITS.md)
 
 This is a complete three-year campaign for Game Boy Color and ModRetro Chromatic. All five labs are playable. We’ve tested the game in PyBoy and are looking for feedback from **physical Chromatic owners**. There’s no in-game autosave, so plan to finish your run in one sitting.
 
 ## 1. Get the game
 
-Sign in to GitHub with the account that accepted the beta invitation. Use the download link above. If the link opens a file page, click **Download raw file** on [AILabTycoon.gbc](AILabTycoon.gbc). If you downloaded the whole repository as a ZIP, extract it first. You only need the **262,144-byte** `.gbc` file. No build tools are needed.
+Click **Download AILabTycoon.gbc** above. You can download the game without a GitHub account or invitation. If the link opens a file page, click **Download raw file** on [AILabTycoon.gbc](AILabTycoon.gbc). If you downloaded the whole repository as a ZIP, extract it first. You only need the **262,144-byte** `.gbc` file. No build tools are needed.
 
 ## 2. Choose how to play
 
@@ -33,7 +33,7 @@ You’ll need the [compatible cartridge and activation code](https://openai.com/
 2. Put `AILabTycoon.gbc` in its own local folder and open that folder in Codex. With the Chromatic powered off, insert the writable cartridge. Connect the handheld with the data cable and power it on.
 3. Use the ModRetro Chromatic plugin in a new local chat. Ask it to inspect this beta before writing anything.
 
-   > I have permission to beta test AI Lab Tycoon. Inspect AILabTycoon.gbc in this folder, verify its size and SHA-256 against the beta guide, and boot it in PyBoy. Identify my connected Chromatic and writable cartridge. Stop before writing.
+   > I’m testing AI Lab Tycoon Beta 1. Inspect AILabTycoon.gbc in this folder, verify its size and SHA-256 against the beta guide, and boot it in PyBoy. Identify my connected Chromatic and writable cartridge. Stop before writing.
 
 4. Confirm the file matches the details below. If the correct device and writable cartridge are identified and you accept the data loss, ask Codex to flash that exact ROM to that cartridge. Review the [installation warning](https://developers.openai.com/blog/build-a-game-with-modretro-chromatic#deploy-to-device) before confirming. Leave the cable connected until the write reports success.
 5. After success, power the Chromatic off, disconnect USB and boot from the cartridge. If a write fails or the status is unclear, stop and save the error message instead of retrying.
@@ -61,7 +61,7 @@ Play 12 quarters and finish with **70 points or more**, with safety and morale b
 
 ## 4. Tell me what happened
 
-[Open an issue](https://github.com/shaunralston/AI-Lab-Tycoon/issues/new). I’d love to hear which decision you’d take back. For hardware tests, please include the following details.
+Sign in to GitHub to [open an issue](https://github.com/shaunralston/AI-Lab-Tycoon/issues/new). Reports are public. I’d love to hear which decision you’d take back. For hardware tests, please include the following details.
 
 - Chromatic edition, firmware if known, and cartridge model or emulator
 - Whether the five portraits, music and title appeared correctly
